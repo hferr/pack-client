@@ -2,6 +2,12 @@
 
 Client for the Pack API, built using React.
 
+## Live
+
+This application is deployed on vercel and render and be accessed here: https://pack-client.vercel.app/
+
+> Note: The free tier of Render spins down the instance due to inactivity so it may take a while to load
+
 ## Quick Start
 
 In the project directory, you can use the following command to run the app locally in development mode:
