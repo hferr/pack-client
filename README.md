@@ -1,6 +1,6 @@
 # Pack Client
 
-Client for the Pack API, built using React.
+Client for the Pack API, built using React. The backend repo related to this project can be found [here](https://github.com/hferr/pack-api).
 
 ## Live
 
